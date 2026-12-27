@@ -1,0 +1,8 @@
+{
+  "name": "arnab-x-kv",
+  "version": "1.0.0",
+  "description": "ARNAB × KV — Log-Structured Merge-Tree (LSM) Storage Engine with Bloom Filters, SSTables & Leveled Compaction",
+  "type": "module",
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=22" }
+}
